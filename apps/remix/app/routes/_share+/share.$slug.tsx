@@ -12,15 +12,15 @@ export function meta({ params: { slug } }: Route.MetaArgs) {
   }
 
   return [
-    { title: 'Atty AI - Share' },
-    { description: 'A document was signed with Atty AI.' },
+    { title: 'Southern Spark - Share' },
+    { description: 'A document was signed with Southern Spark.' },
     {
       property: 'og:title',
-      content: 'Atty AI Agreements',
+      content: 'Southern Spark Agreements',
     },
     {
       property: 'og:description',
-      content: 'A document was signed with Atty AI.',
+      content: 'A document was signed with Southern Spark.',
     },
     {
       property: 'og:type',
@@ -32,7 +32,7 @@ export function meta({ params: { slug } }: Route.MetaArgs) {
     },
     {
       name: 'twitter:site',
-      content: '@atty_ai',
+      content: '@southernspark',
     },
     {
       name: 'twitter:card',
@@ -44,7 +44,7 @@ export function meta({ params: { slug } }: Route.MetaArgs) {
     },
     {
       name: 'twitter:description',
-      content: 'A document was signed with Atty AI.',
+      content: 'A document was signed with Southern Spark.',
     },
   ];
 }
@@ -69,8 +69,8 @@ export const loader = async ({ request, params: { slug } }: Route.LoaderArgs) =>
     return {};
   }
 
-  // Atty AI fork: send people to the Atty AI site instead of documenso.com.
-  throw redirect('https://atty.ai');
+  // Southern Spark fork: send people to the Southern Spark site instead of documenso.com.
+  throw redirect('https://southernspark.org');
 };
 
 export default function SharePage() {

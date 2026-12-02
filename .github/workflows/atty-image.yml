@@ -1,10 +1,10 @@
-name: Atty AI image
+name: Fork images (Atty AI, Southern Spark)
 
-# Builds the Atty AI fork of Documenso and publishes it to GHCR.
+# Builds the Atty AI and Southern Spark builds of the Documenso fork and publishes it to GHCR.
 # sign.atty.ai (Railway project atty-esign) runs ghcr.io/atty-ai/documenso:<tag>.
 on:
   push:
-    branches: ['atty/**']
+    branches: ['atty/**', 'spark/**']
   workflow_dispatch:
 
 concurrency:
@@ -25,9 +25,10 @@ jobs:
       - name: Image tags
         id: tags
         run: |
-          base="${GITHUB_REF_NAME#atty/}"            # e.g. v2.21.1
+          brand="${GITHUB_REF_NAME%%/*}"; base="${GITHUB_REF_NAME#*/}"   # e.g. atty, v2.21.1
+          case "$brand" in atty|spark) ;; *) echo "branch must be atty/* or spark/*"; exit 1 ;; esac
           short="$(git rev-parse --short=7 HEAD)"
-          echo "list=ghcr.io/atty-ai/documenso:atty-${base},ghcr.io/atty-ai/documenso:atty-${base}-${short}" >> "$GITHUB_OUTPUT"
+          echo "list=ghcr.io/atty-ai/documenso:${brand}-${base},ghcr.io/atty-ai/documenso:${brand}-${base}-${short}" >> "$GITHUB_OUTPUT"
 
       - uses: docker/setup-buildx-action@8d2750c68a42422c14e847fe6c8ac0403b4cbd6f # v3.12.0
 
@@ -48,5 +49,5 @@ jobs:
           cache-to: type=gha,mode=max
           labels: |
             org.opencontainers.image.source=https://github.com/atty-ai/documenso
-            org.opencontainers.image.description=Documenso v2.21.1 with Atty AI branding (AGPL-3.0, source in this repository)
+            org.opencontainers.image.description=Documenso v2.21.1 with ${{ startsWith(github.ref_name, 'spark/') && 'Southern Spark' || 'Atty AI' }} branding (AGPL-3.0, source in this repository)
             org.opencontainers.image.licenses=AGPL-3.0

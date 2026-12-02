@@ -90,7 +90,7 @@ export const AppNavMobile = ({ isMenuOpen, onMenuOpenChange }: AppNavMobileProps
     <Sheet open={isMenuOpen} onOpenChange={onMenuOpenChange}>
       <SheetContent className="flex w-full max-w-[350px] flex-col">
         <Link to="/" onClick={handleMenuItemClick}>
-          <img src={LogoImage} alt="Atty AI" className="dark:invert" width={48} height={25} />
+          <img src={LogoImage} alt="Southern Spark" className="dark:invert" width={48} height={25} />
         </Link>
 
         <div className="mt-8 flex w-full flex-col items-start gap-y-4">
@@ -124,7 +124,7 @@ export const AppNavMobile = ({ isMenuOpen, onMenuOpenChange }: AppNavMobileProps
           </div>
 
           <p className="text-muted-foreground text-sm">
-            © {new Date().getFullYear()} Jonie.ai, LLC d/b/a Atty AI
+            © {new Date().getFullYear()} Southern Spark Enterprises, LLC
             <br />
             <Trans>All rights reserved.</Trans>
           </p>

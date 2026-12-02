@@ -1,6 +1,6 @@
 {
-  "name": "Atty AI",
-  "short_name": "Atty AI",
+  "name": "Southern Spark",
+  "short_name": "Southern Spark",
   "icons": [
     {
       "src": "./android-chrome-192x192.png",
@@ -13,7 +13,7 @@
       "type": "image/png"
     }
   ],
-  "theme_color": "#0A0A0A",
+  "theme_color": "#0d0d0d",
   "background_color": "#FFFFFF",
   "display": "standalone"
 }

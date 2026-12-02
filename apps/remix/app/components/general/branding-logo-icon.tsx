@@ -2,11 +2,12 @@ import type { SVGAttributes } from 'react';
 
 export type LogoProps = SVGAttributes<SVGSVGElement>;
 
-// Atty AI icon: the "a" of the atty wordmark, replacing the Documenso mark in this fork.
+// Southern Spark icon (yellow bolt), replacing the Documenso mark in this fork.
 export const BrandingLogoIcon = ({ ...props }: LogoProps) => {
   return (
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="2 9 25 23.5" {...props}>
-      <path fill="currentColor" d="M13.9646 9.92081C14.067 9.9035 14.5096 9.89866 14.648 9.89827C17.0664 9.89149 18.9219 10.5941 20.633 12.2741C20.6147 11.6268 20.5199 11.0813 20.5322 10.3874C21.6945 10.3523 22.8804 10.3998 24.045 10.3824C24.687 10.3728 25.3537 10.3767 25.9952 10.3984C26.0234 11.2501 26.0025 12.185 26.0029 13.0445L26.0054 17.8087L26.0004 30.7597L20.6754 30.7635C20.7289 30.2872 20.7199 29.1695 20.7345 28.6417C20.2217 29.1974 19.8346 29.5309 19.2082 29.9541C18.0585 30.7144 16.738 31.1785 15.3648 31.305C12.749 31.5367 10.1489 30.7149 8.14336 29.0224C3.70016 25.2799 3.1931 17.9089 6.92852 13.4978C8.71336 11.4305 11.2402 10.1459 13.9646 9.92081ZM15.7957 26.2947C18.9598 26.0563 21.3284 23.2977 21.0804 20.1395C20.8324 16.9814 18.0622 14.6249 14.8995 14.8816C11.7499 15.1374 9.40125 17.8891 9.6482 21.0342C9.8952 24.1793 12.6446 26.5321 15.7957 26.2947Z" />
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" {...props}>
+      <rect width="64" height="64" rx="14" fill="#0d0d0d" />
+      <path d="M36 8 12 38h16l-2 18 26-32H36l0-16Z" fill="#f5e021" />
     </svg>
   );
 };

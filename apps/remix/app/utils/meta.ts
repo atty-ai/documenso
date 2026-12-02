@@ -3,11 +3,11 @@ import { i18n, type MessageDescriptor } from '@lingui/core';
 
 export const appMetaTags = (title?: MessageDescriptor) => {
   const description =
-    'Atty AI agreements: review and sign your Atty AI documents securely online.';
+    'Southern Spark agreements: review and sign your Southern Spark documents securely online.';
 
   return [
     {
-      title: title ? `${i18n._(title)} - Atty AI` : 'Atty AI',
+      title: title ? `${i18n._(title)} - Southern Spark` : 'Southern Spark',
     },
     {
       name: 'description',
@@ -16,11 +16,11 @@ export const appMetaTags = (title?: MessageDescriptor) => {
     {
       name: 'keywords',
       content:
-        'Atty AI, agreements, electronic signature',
+        'Southern Spark, agreements, electronic signature',
     },
     {
       name: 'author',
-      content: 'Jonie.ai, LLC d/b/a Atty AI',
+      content: 'Southern Spark Enterprises, LLC',
     },
     {
       name: 'robots',
@@ -28,7 +28,7 @@ export const appMetaTags = (title?: MessageDescriptor) => {
     },
     {
       property: 'og:title',
-      content: 'Atty AI Agreements',
+      content: 'Southern Spark Agreements',
     },
     {
       property: 'og:description',
@@ -48,7 +48,7 @@ export const appMetaTags = (title?: MessageDescriptor) => {
     },
     {
       name: 'twitter:site',
-      content: '@atty_ai',
+      content: '@southernspark',
     },
     {
       name: 'twitter:description',

@@ -15,7 +15,7 @@ export const EmbedDocumentCompleted = ({ name, signature }: EmbedDocumentComplet
       <div className="embed--DocumentCompletedCard w-full max-w-sm md:max-w-md">
         <SigningCard3D
           className="mx-auto w-full"
-          name={name || 'Atty AI'}
+          name={name || 'Southern Spark'}
           signature={signature}
           signingCelebrationImage={signingCelebration}
         />
